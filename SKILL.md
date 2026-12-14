@@ -21,6 +21,8 @@ This skill has three modes. Pick the one that matches the request; a full evalua
 
 **Out of scope:** designing or tuning the model itself; building evaluation datasets or benchmarks; interactive dashboard products. LLM and agent evaluation visuals are planned (`references/07-llm-agent-eval.md`).
 
+General data exploration and cleaning (loading, missing values, outliers, distributions, step-by-step teaching EDA) belong to the `data-eda` skill in [ml-workflow-skills](https://github.com/terryllm/ml-workflow-skills); `references/03-data-before-model.md` stays focused on diagnosing the data before an evaluation.
+
 ## Mode 1 — Plan
 
 1. **Audience and decision.** Ask (or infer) who will read the charts and what they must decide: ship or not, pick a model, set a threshold, trust a prediction. A data scientist and a hotel manager need different charts (Kosslyn: *Relevance*, *Appropriate Knowledge*).

@@ -2,6 +2,8 @@
 
 Source: CA6002 Ch 2.1 (EDA and correlation), Ch 2.2 (count, scatter, parallel coordinates), Ch 2.3 (time series). Leakage and duplicate diagnostics are extensions from the hotel-cancellation case study.
 
+For general exploration and cleaning of a new dataset, use the `data-eda` skill in [ml-workflow-skills](https://github.com/terryllm/ml-workflow-skills); this file covers the pre-evaluation diagnosis.
+
 An evaluation chart is only as honest as the split behind it. Check these before Plan mode recommends any performance chart.
 
 ## 1. EDA flow
